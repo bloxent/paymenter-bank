@@ -1,0 +1,1 @@
+<div class="bx" style="margin-bottom: 1rem">@include('bxbank::kit')<p class="bx-box"><span class="bx-state is-wait">{{ __('bxbank::t.waiting', ['day' => $sent->at->isoFormat('LL')]) }}</span></p></div>
