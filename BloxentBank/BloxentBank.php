@@ -29,7 +29,7 @@ use function Livewire\on;
 #[ExtensionMeta(
     name: 'Bank transfer',
     description: 'Bills paid by transfer: a reference banks can check, a code for the banking app, and statements that pay the bills by themselves.',
-    version: '1.0.0',
+    version: '1.0.1',
     author: 'Bloxent by Zrzur',
     url: 'https://github.com/bloxent/paymenter-bank',
     icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiBmaWxsPSJub25lIj48cGF0aCBkPSJNNjQgMTNMMTEyIDM4VjQ2SDE2VjM4WiIgZmlsbD0iI0YyQUI2MiIgc3Ryb2tlPSIjRjJBQjYyIiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48Y2lyY2xlIGN4PSI2NCIgY3k9IjMzIiByPSI2LjUiIGZpbGw9IiNGRkQ4QUUiLz48cmVjdCB4PSIyMiIgeT0iNTYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIzNiIgcng9IjUiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI0NSIgeT0iNTYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIzNiIgcng9IjUiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI2OCIgeT0iNTYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIzNiIgcng9IjUiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSI5MSIgeT0iNTYiIHdpZHRoPSIxNiIgaGVpZ2h0PSIzNiIgcng9IjUiIGZpbGw9IiM4RTg3RTAiLz48cmVjdCB4PSIxMiIgeT0iOTkiIHdpZHRoPSIxMDQiIGhlaWdodD0iMTYiIHJ4PSI4IiBmaWxsPSIjNTc1MTk5Ii8+PC9zdmc+',
